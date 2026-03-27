@@ -1,0 +1,27 @@
+body, html { margin: 0; padding: 0; background-color: #211e1c; color: #d7ccc8; font-family: sans-serif; height: 100%; }
+.container { width: 100%; max-width: 450px; margin: 0 auto; padding: 15px; box-sizing: border-box; }
+.screen { background-color: #2d2926; padding: 30px 20px; border-radius: 20px; text-align: center; margin-top: 40px; position: relative; border: 1px solid #3e3834; }
+.card-screen { padding: 0; overflow: hidden; }
+.icon-header { font-size: 40px; margin-bottom: 12px; }
+h2 { color: #ffffff; margin: 0 0 10px 0; font-size: 22px; }
+.subtitle { color: #a1887f; font-size: 14px; margin-bottom: 20px; line-height: 1.4; }
+textarea, input[type="text"] { width: 100%; background-color: #3e3834; border: 1px solid #4e443f; color: #ffffff; padding: 15px; border-radius: 12px; font-size: 16px; margin-bottom: 15px; box-sizing: border-box; outline: none; }
+.btn-primary { width: 100%; height: 55px; background-color: #8d6e63; color: #ffffff; border: none; border-radius: 12px; font-weight: bold; cursor: pointer; font-size: 16px; text-transform: uppercase; }
+.game-link { display: block; word-break: break-all; background-color: #1a1817; color: #64b5f6; padding: 15px; border-radius: 12px; text-decoration: underline; font-size: 13px; border: 1px solid #4e443f; }
+.privacy-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #211e1c; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 30px; box-sizing: border-box; }
+.role-card { border-radius: 20px; text-align: left; overflow: hidden; position: relative; background-color: #2d2926; box-sizing: border-box; border: 5px solid #3e3834; }
+.faction-good { border-color: #64b5f6; }
+.faction-evil { border-color: #e57373; }
+.role-header { padding: 25px 20px; background-color: #262321; text-align: center; border-bottom: 1px solid #3e3834; }
+.role-name { font-size: 26px; margin: 0; color: #ffffff; font-weight: bold; }
+.faction-badge { display: inline-block; padding: 5px 15px; border-radius: 20px; font-weight: bold; margin-top: 10px; font-size: 11px; }
+.faction-good .faction-badge { background-color: #64b5f6; color: #1a1817; }
+.faction-evil .faction-badge { background-color: #e57373; color: #1a1817; }
+.role-body { padding: 20px; }
+.info { margin-bottom: 20px; border-bottom: 1px solid #3e3834; padding-bottom: 10px; }
+.info:last-child { border: none; }
+.info h3 { font-size: 11px; color: #8d6e63; margin: 0 0 5px 0; text-transform: uppercase; }
+.info p { font-size: 15px; color: #bcaaa4; margin: 0; line-height: 1.4; }
+.role-footer { padding: 15px; background-color: #262321; }
+.btn-next { width: 100%; padding: 14px; background-color: #3e3834; color: #d7ccc8; border: 1px solid #4e443f; border-radius: 10px; cursor: pointer; font-weight: bold; }
+.meta { font-size: 11px; color: #5d4037; margin-top: 20px; }

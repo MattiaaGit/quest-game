@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Quest Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- MASTER SETUP -->
+        <div id="master-setup" class="screen" style="display: none;">
+            <div class="icon-header">👑</div>
+            <h2>Pannello di Configurazione</h2>
+            <p class="subtitle">Nomi giocatori (uno per riga, 4-10):</p>
+            <textarea id="nomiGiocatori" rows="6"></textarea>
+            <button class="btn-primary" onclick="generaLinkPartita()">Genera Partita</button>
+            <div id="link-box" style="display:none; margin-top:20px;">
+                <p class="subtitle">Condividi questo link:</p>
+                <a id="link-anchor" class="game-link" href="#">Link Partita</a>
+            </div>
+        </div>
+
+        <!-- PLAYER LOGIN -->
+        <div id="role-login" class="screen" style="display: none;">
+            <div class="icon-header">👤</div>
+            <h2>Chi sei?</h2>
+            <input type="text" id="player-name-input" placeholder="Tuo nome...">
+            <button class="btn-primary" onclick="showRoleCard()">Vedi Ruolo</button>
+            <p id="game-info" class="meta"></p>
+        </div>
+
+        <!-- SCHEDA RUOLO -->
+        <div id="role-display" class="screen card-screen" style="display: none;">
+            <div id="security-overlay" class="privacy-overlay">
+                <div class="icon-header">🕶️</div>
+                <p id="ui-first-leader-overlay" style="color: #64b5f6; margin-bottom: 10px; font-weight: bold;"></p>
+                <p>Assicurati che nessuno stia guardando</p>
+                <button class="btn-primary" style="margin-top: 25px;" onclick="document.getElementById('security-overlay').style.display='none'">SVELA RUOLO</button>
+            </div>
+            <div id="role-card-ui" class="role-card">
+                <header class="role-header">
+                    <h1 id="ui-name" class="role-name">-</h1>
+                    <span id="ui-faction" class="faction-badge">-</span>
+                </header>
+                <div class="role-body">
+                    <div class="info"><h3>🎯 Obiettivo</h3><p id="ui-goal">-</p></div>
+                    <div class="info"><h3>⚡ Poteri</h3><p id="ui-power">-</p></div>
+                    <div class="info"><h3>👁️ Conoscenza</h3><p id="ui-knowledge">-</p></div>
+                </div>
+                <footer class="role-footer">
+                    <button class="btn-next" onclick="prossimaPartita()">🏁 NUOVA PARTITA (Mescola ruoli)</button>
+                </footer>
+            </div>
+        </div>
+    </div>
+    <script src="quest.js"></script>
+</body>
+</html>
+
+
+
+
+
